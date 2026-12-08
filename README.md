@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Junior`**
 
-Me chamo Pedro Mota Maia, tenho 21 anos e sou natural do Rio de Janeiro.
+Me chamo Pedro Mota Maia, tenho 22 anos e sou natural do Rio de Janeiro.
 
 ---
 
